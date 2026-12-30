@@ -1,0 +1,62 @@
+[
+    {
+        "id": 1,
+        "name": "Sai",
+        "python": 85,
+        "maths": 90,
+        "science": 80,
+        "total": 255,
+        "average": 85.0,
+        "grade": "B",
+        "email": "Sincere@april.biz",
+        "city": "Gwenborough"
+    },
+    {
+        "id": 2,
+        "name": "Ravi",
+        "python": 75,
+        "maths": 70,
+        "science": 85,
+        "total": 230,
+        "average": 76.67,
+        "grade": "C",
+        "email": "Shanna@melissa.tv",
+        "city": "Wisokyburgh"
+    },
+    {
+        "id": 3,
+        "name": "Arjun",
+        "python": 95,
+        "maths": 88,
+        "science": 92,
+        "total": 275,
+        "average": 91.67,
+        "grade": "A",
+        "email": "Nathan@yesenia.net",
+        "city": "McKenziehaven"
+    },
+    {
+        "id": 4,
+        "name": "Priya",
+        "python": 60,
+        "maths": 65,
+        "science": 70,
+        "total": 195,
+        "average": 65.0,
+        "grade": "D",
+        "email": "Julianne.OConner@kory.org",
+        "city": "South Elvis"
+    },
+    {
+        "id": 5,
+        "name": "Rahul",
+        "python": 55,
+        "maths": 50,
+        "science": 65,
+        "total": 170,
+        "average": 56.67,
+        "grade": "F",
+        "email": "Lucio_Hettinger@annie.ca",
+        "city": "Roscoeview"
+    }
+]
